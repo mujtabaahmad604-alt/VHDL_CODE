@@ -1,0 +1,7 @@
+# compile vhdl design source files
+vhdl xil_defaultlib  \
+"../../../../vending machine.srcs/sources_1/new/vending_machine.vhd" \
+"../../../../vending machine.srcs/sim_1/new/ven_tb.vhd" \
+
+# Do not sort compile order
+nosort
