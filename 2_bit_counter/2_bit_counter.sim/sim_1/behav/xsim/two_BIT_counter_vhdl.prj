@@ -1,0 +1,7 @@
+# compile vhdl design source files
+vhdl xil_defaultlib  \
+"../../../../2_bit_counter.srcs/sources_1/imports/new/JK_FF.vhd" \
+"../../../../2_bit_counter.srcs/sources_1/new/two_bit_counter.vhd" \
+
+# Do not sort compile order
+nosort
