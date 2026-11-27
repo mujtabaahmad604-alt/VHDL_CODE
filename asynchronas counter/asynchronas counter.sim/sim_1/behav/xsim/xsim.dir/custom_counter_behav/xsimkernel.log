@@ -1,0 +1,7 @@
+Running: xsim.dir/custom_counter_behav/xsimk.exe -simmode gui -wdb custom_counter_behav.wdb -simrunnum 0 -socket 62818
+Design successfully loaded
+Design Loading Memory Usage: 18984 KB (Peak: 18984 KB)
+Design Loading CPU Usage: 218 ms
+Simulation completed
+Simulation Memory Usage: 19616 KB (Peak: 19616 KB)
+Simulation CPU Usage: 374 ms

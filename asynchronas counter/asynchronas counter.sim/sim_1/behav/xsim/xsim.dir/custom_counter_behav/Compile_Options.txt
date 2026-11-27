@@ -1,0 +1,1 @@
+--incr --debug "typical" --relax --mt "2" -L "xil_defaultlib" -L "secureip" --snapshot "custom_counter_behav" "xil_defaultlib.custom_counter" -log "elaborate.log" 
